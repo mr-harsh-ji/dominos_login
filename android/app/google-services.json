@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "735904849421",
+    "project_id": "fir-tutorial-53afc",
+    "storage_bucket": "fir-tutorial-53afc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735904849421:android:be44c1c3180e0183893f44",
+        "android_client_info": {
+          "package_name": "com.example.dominos_login"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "735904849421-oiju555kifulm34q3dm3hc8lbg8qggkq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dominos_login",
+            "certificate_hash": "15fb9b9974a83a438bd716bac91c6b738493b6b3"
+          }
+        },
+        {
+          "client_id": "735904849421-he4cdb0gur4fluhmvi9j1iiq4b1fdcg1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdaRgqp3_ilTyqBwbckxeijxtjGK8apWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "735904849421-he4cdb0gur4fluhmvi9j1iiq4b1fdcg1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "735904849421-6qradr0hp3jml81lue6ussc9u1nn2d1i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dominosLogin"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735904849421:android:ca40e5b6f97dbeb3893f44",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "735904849421-he4cdb0gur4fluhmvi9j1iiq4b1fdcg1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdaRgqp3_ilTyqBwbckxeijxtjGK8apWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "735904849421-he4cdb0gur4fluhmvi9j1iiq4b1fdcg1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "735904849421-6qradr0hp3jml81lue6ussc9u1nn2d1i.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dominosLogin"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
